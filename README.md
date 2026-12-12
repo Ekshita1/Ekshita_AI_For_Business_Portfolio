@@ -49,3 +49,9 @@ Project 7 Chapter 16: Natural Language Processing<br>
 ## Link to the Project Notebooks
 
 https://colab.research.google.com/drive/1lhXJHiH-StRejIjl_wHQiAOMvCOH6JR9?usp=sharing
+https://colab.research.google.com/drive/1N5asGcPpDaapjq3D99dFFKdY90_txAqW?usp=sharing
+https://colab.research.google.com/drive/1N5asGcPpDaapjq3D99dFFKdY90_txAqW?usp=sharing
+https://colab.research.google.com/drive/1bgfZwYHFch93FvPROVPHPOxWkiEFfdm3?usp=sharing
+https://colab.research.google.com/drive/1unNtGduQiC6y1geSS-Zi9L71c3SyQezG
+https://colab.research.google.com/drive/1unNtGduQiC6y1geSS-Zi9L71c3SyQezG
+https://colab.research.google.com/drive/1Rn4ECwf6cALVVdKt93s-83sAdkSIdi0F?usp=sharing
